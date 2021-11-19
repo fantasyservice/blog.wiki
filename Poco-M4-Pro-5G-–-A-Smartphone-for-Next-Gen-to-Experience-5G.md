@@ -40,7 +40,7 @@ The latest phone from a leading brand – Poco M4 Pro 5G comes with 6.6" FHD+ Dy
 
 This display provides a variable refresh rate suitable for a variety of different applications. Made with flagship LCD materials, it delivers a high 90Hz refresh rate and 240Hz touch sampling rate.
 
-There is a lot more to speak about the new [Poco M4 Pro 5G](https://www.recycledevice.com/sell-mobile/apple). Browse the right site and go through the details before place your order.
+There is a lot more to speak about the new [Poco M4 Pro 5G](https://www.recycledevice.com/sell-mobile/poco). Browse the right site and go through the details before place your order.
 
 ![](https://www.recycledevice.com)
 
